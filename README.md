@@ -99,7 +99,7 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 | # | Item | Sale Date | Price | Status | Details |
 | --- | --- | --- | --- | --- | --- |
-| ⚪ 001 | Nintendo Switch Lite Pink | — | — | Active | [View](./repairs/001-nintendo-switch-lite-pink/README.md) |
+| 🟠 001 | Nintendo Switch Lite Pink | — | — | Active | [View](./repairs/001-nintendo-switch-lite-pink/README.md) |
 | ⚪ 004 | Nintendo Switch 2 Black + Games and Case | 2025-12-02 | 90 € | Pending notes | [View](./repairs/004-nintendo-switch-2-black-games-and-case/README.md) |
 | ⚪ 009 | Nintendo Switch Unpatched Bundle | 2022-09-16 | 200 € | Pending notes | [View](./repairs/009-nintendo-switch-unpatched-bundle/README.md) |
 
@@ -109,7 +109,7 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 | # | Item | Sale Date | Price | Status | Details |
 | --- | --- | --- | --- | --- | --- |
-| ⚪ 002 | Nintendo Switch Joy-Con Green and Pink | — | — | Active | [View](./repairs/002-nintendo-switch-joy-con-green-and-pink/README.md) |
+| 🟠 002 | Nintendo Switch Joy-Con Green and Pink | — | — | Active | [View](./repairs/002-nintendo-switch-joy-con-green-and-pink/README.md) |
 | ⚪ 031 | Xbox Series X/S Controller Robot White | 2024-08-13 | 32 € | Pending notes | [View](./repairs/031-xbox-series-x-s-controller-robot-white/README.md) |
 | ⚪ 018 | PSP 2000 Screen and Battery | 2021-10-20 | 15 € | Pending notes | [View](./repairs/018-psp-2000-screen-and-battery/README.md) |
 | ⚪ 020 | Nintendo 2DS Motherboard (Screens Not Turning On) | 2021-10-01 | 5 € | Pending notes | [View](./repairs/020-nintendo-2ds-motherboard-screens-not-turning-on/README.md) |
@@ -120,7 +120,7 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 | # | Item | Sale Date | Price | Status | Details |
 | --- | --- | --- | --- | --- | --- |
-| ⚪ 027 | WiWi Console | 2021-08-18 | 10 € | Pending notes | [View](./repairs/027-wiwi-console/README.md) |
+| 🟠 027 | WiWi Console | 2021-08-18 | 10 € | Pending notes | [View](./repairs/027-wiwi-console/README.md) |
 
 ## <img src="./assets/icons/smartphone.svg" width="28" align="absmiddle" alt="Smartphones" /> Smartphones
 
@@ -130,7 +130,7 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 | --- | --- | --- | --- | --- | --- |
 | ⚪ 045 | Xiaomi Redmi Note 8 Pro Blue 6GB | 2024-10-21 | 70 € | Pending notes | [View](./repairs/045-xiaomi-redmi-note-8-pro-blue-6gb/README.md) |
 | ⚪ 046 | Xiaomi Redmi Note 6 Pro | 2024-09-29 | 55 € | Pending notes | [View](./repairs/046-xiaomi-redmi-note-6-pro/README.md) |
-| ⚪ 047 | Xiaomi Mi A2 Lite | 2024-07-30 | 45 € | Pending notes | [View](./repairs/047-xiaomi-mi-a2-lite/README.md) |
+| 🟠 047 | Xiaomi Mi A2 Lite | 2024-07-30 | 45 € | Pending notes | [View](./repairs/047-xiaomi-mi-a2-lite/README.md) |
 | ⚪ 048 | Xiaomi Redmi Note 9S | 2023-12-06 | 60 € | Pending notes | [View](./repairs/048-xiaomi-redmi-note-9s/README.md) |
 | ⚪ 049 | Elephone S8 | 2021-01-14 | 10 € | Pending notes | [View](./repairs/049-elephone-s8/README.md) |
 | ⚪ 050 | Elephone S8 Phone Battery | 2020-10-09 | 5 € | Pending notes | [View](./repairs/050-elephone-s8-battery/README.md) |
@@ -141,10 +141,10 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 | # | Item | Sale Date | Price | Status | Details |
 | --- | --- | --- | --- | --- | --- |
-| ⚪ 051 | Aerocool XPredator X3 Mini-ATX Cube Case | 2023-12-14 | 20 € | Pending notes | [View](./repairs/051-aerocool-xpredator-x3-miniatx-cube-case/README.md) |
-| ⚪ 052 | ASUS H110M-D + 8 GB RAM 2133MHz | 2023-11-17 | 35 € | Pending notes | [View](./repairs/052-asus-h110m-d-8gb-ram/README.md) |
-| ⚪ 053 | Gaming PC Intel RGB GTX 1060 i7-4770K | 2022-10-21 | 500 € | Pending notes | [View](./repairs/053-gaming-pc-intel-rgb-gtx-1060-i7-4770k/README.md) |
-| ⚪ 054 | Kingston A400 480GB SSD 2.5" SATA 3 | 2022-10-15 | 30 € | Pending notes | [View](./repairs/054-kingston-a400-480gb-ssd/README.md) |
+| 🟠 051 | Aerocool XPredator X3 Mini-ATX Cube Case | 2023-12-14 | 20 € | Pending notes | [View](./repairs/051-aerocool-xpredator-x3-miniatx-cube-case/README.md) |
+| 🟠 052 | ASUS H110M-D + 8 GB RAM 2133MHz | 2023-11-17 | 35 € | Pending notes | [View](./repairs/052-asus-h110m-d-8gb-ram/README.md) |
+| 🟠 053 | Gaming PC Intel RGB GTX 1060 i7-4770K | 2022-10-21 | 500 € | Pending notes | [View](./repairs/053-gaming-pc-intel-rgb-gtx-1060-i7-4770k/README.md) |
+| 🟠 054 | Kingston A400 480GB SSD 2.5" SATA 3 | 2022-10-15 | 30 € | Pending notes | [View](./repairs/054-kingston-a400-480gb-ssd/README.md) |
 | ⚪ 055 | NVIDIA GeForce GTX 770 | 2020-12-22 | 60 € | Pending notes | [View](./repairs/055-nvidia-geforce-gtx-770/README.md) |
 
 ## <img src="./assets/icons/electronics.svg" width="28" align="absmiddle" alt="Wearables & Other Electronics" /> Wearables & Other Electronics
@@ -153,11 +153,11 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 | # | Item | Sale Date | Price | Status | Details |
 | --- | --- | --- | --- | --- | --- |
-| ⚪ 056 | Apple Watch Series 7 45mm Green GPS+Cellular | 2026-01-13 | 150 € | Pending notes | [View](./repairs/056-apple-watch-series-7-45mm-green-gps-cellular/README.md) |
-| ⚪ 057 | Aura TDT Receiver | 2021-01-04 | 10 € | Pending notes | [View](./repairs/057-aura-tdt-receiver/README.md) |
-| ⚪ 058 | Airis Kira K7000 Charger | 2021-01-04 | 2 € | Pending notes | [View](./repairs/058-airis-kira-k7000-charger/README.md) |
-| ⚪ 059 | Belson TDT Receiver | 2020-11-09 | 10 € | Pending notes | [View](./repairs/059-belson-tdt-receiver/README.md) |
-| ⚪ 060 | Sky TV Box | 2020-09-11 | 10 € | Pending notes | [View](./repairs/060-sky-tv-box/README.md) |
+| 🟠 056 | Apple Watch Series 7 45mm Green GPS+Cellular | 2026-01-13 | 150 € | Pending notes | [View](./repairs/056-apple-watch-series-7-45mm-green-gps-cellular/README.md) |
+| 🟠 057 | Aura TDT Receiver | 2021-01-04 | 10 € | Pending notes | [View](./repairs/057-aura-tdt-receiver/README.md) |
+| 🟠 058 | Airis Kira K7000 Charger | 2021-01-04 | 2 € | Pending notes | [View](./repairs/058-airis-kira-k7000-charger/README.md) |
+| 🟠 059 | Belson TDT Receiver | 2020-11-09 | 10 € | Pending notes | [View](./repairs/059-belson-tdt-receiver/README.md) |
+| 🟠 060 | Sky TV Box | 2020-09-11 | 10 € | Pending notes | [View](./repairs/060-sky-tv-box/README.md) |
 
 <!-- NEW_REPAIRS_HERE -->
 
