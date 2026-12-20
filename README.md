@@ -161,6 +161,19 @@ Many of the early DS FAT systems suffered from the same issues. I was fortunate 
 
 <!-- NEW_REPAIRS_HERE -->
 
+## Repair Tools & Equipment
+
+Here is the equipment I use to diagnose, disassemble, solder, and restore consoles and electronics:
+
+| Tool | Model / Details | Notes |
+| --- | --- | --- |
+| Screwdrivers | _Add your screwdriver kit here_ | Used for opening Nintendo handhelds (Tri-wing, Phillips), controllers, and phones |
+| Soldering Iron | _Add your soldering iron model here_ | Through-hole & SMD repairs, charging ports, fuses, and switches |
+| Hot Air Rework Station | _Add your hot air station model here_ | SMD component removal/reflow, charging ports, and connectors |
+| Solder | _Add your solder alloy / brand / diameter here_ | Everyday electronics soldering |
+
+<!-- Optional: add flux, solder wick, tweezers, Kapton tape, multimeter, microscope, etc. -->
+
 ## Updating This Repository
 
 To check for new Wallapop listings without overwriting any edited repair notes:
