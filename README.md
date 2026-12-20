@@ -1,6 +1,6 @@
 # Console Repair Portfolio
 
-Welcome to my console repair shop portfolio! I diagnose, repair, restore, and test gaming consoles — specializing in Nintendo handhelds (DS, DS Lite, DSi, DSi XL, 2DS, Switch, Switch Lite) as well as other consoles and hardware.
+Welcome to my console repair shop portfolio! I diagnose, repair, restore, and test gaming consoles - specializing in Nintendo handhelds (DS, DS Lite, DSi, DSi XL, 2DS, Switch, Switch Lite) as well as other consoles and hardware.
 
 You can browse my active and past listings on [Wallapop](https://es.wallapop.com/user/letiggerm-98457574).
 
