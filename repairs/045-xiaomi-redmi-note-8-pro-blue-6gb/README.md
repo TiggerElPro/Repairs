@@ -3,7 +3,7 @@
 **Category:** Smartphones | **Status:** Sold | **Sale Date:** 2024-10-21 | **Price:** 70 €
 
 ## Problem
-<!-- Write the initial issue or symptoms here -->
+Faulty USB-C Board. Broken backplate. Scratched camera lens. Broken screen protector
 
 ## Repair Explanation
 <!-- Write the diagnosis, repair steps, and replaced parts here -->
