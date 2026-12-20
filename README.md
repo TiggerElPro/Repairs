@@ -2,7 +2,7 @@
 
 Welcome to my repair shop portfolio! I diagnose, repair, restore, and test gaming consoles — specializing in Nintendo handhelds (DS, DS Lite, DSi, DSi XL, 2DS, Switch, Switch Lite) — as well as smartphones, PC hardware, and other electronics.
 
-You can browse my active and past listings on [Wallapop](https://es.wallapop.com/user/letiggerm-98457574) or explore the consoles in the [Interactive 3D Viewer](https://tiggerelpro.github.io/Repairs/3d/).
+You can browse my active and past listings on [Wallapop](https://es.wallapop.com/user/letiggerm-98457574).
 
 **Legend:** 🟢 Repaired &nbsp;·&nbsp; 🟠 Sold as-is (not repaired) &nbsp;·&nbsp; ⚪ Unmarked &nbsp;·&nbsp; ⭐ Featured / in-depth
 
@@ -10,17 +10,17 @@ You can browse my active and past listings on [Wallapop](https://es.wallapop.com
 
 ## Categories
 
-- <img src="./assets/icons/ds-fat.svg" width="18" align="absmiddle" alt="Nintendo DS (Original / FAT)" /> [Nintendo DS (Original / FAT)](#-nintendo-ds-original--fat) (9) · [3D](https://tiggerelpro.github.io/Repairs/3d/#ds-fat)
-- <img src="./assets/icons/ds-lite.svg" width="18" align="absmiddle" alt="Nintendo DS Lite" /> [Nintendo DS Lite](#-nintendo-ds-lite) (8) · [3D](https://tiggerelpro.github.io/Repairs/3d/#ds-lite)
-- <img src="./assets/icons/dsi.svg" width="18" align="absmiddle" alt="Nintendo DSi" /> [Nintendo DSi](#-nintendo-dsi) (6) · [3D](https://tiggerelpro.github.io/Repairs/3d/#dsi)
-- <img src="./assets/icons/dsi-xl.svg" width="18" align="absmiddle" alt="Nintendo DSi XL" /> [Nintendo DSi XL](#-nintendo-dsi-xl) (4) · [3D](https://tiggerelpro.github.io/Repairs/3d/#dsi-xl)
-- <img src="./assets/icons/2ds.svg" width="18" align="absmiddle" alt="Nintendo 2DS" /> [Nintendo 2DS](#-nintendo-2ds) (9) · [3D](https://tiggerelpro.github.io/Repairs/3d/#2ds)
-- <img src="./assets/icons/switch.svg" width="18" align="absmiddle" alt="Nintendo Switch / Lite / 2" /> [Nintendo Switch / Lite / 2](#-nintendo-switch--lite--2) (3) · [3D](https://tiggerelpro.github.io/Repairs/3d/#switch)
-- <img src="./assets/icons/controller.svg" width="18" align="absmiddle" alt="Controllers & Console Parts" /> [Controllers & Console Parts](#-controllers--console-parts) (4) · [3D](https://tiggerelpro.github.io/Repairs/3d/#controller)
-- <img src="./assets/icons/retro-handheld.svg" width="18" align="absmiddle" alt="Other Consoles & Handhelds" /> [Other Consoles & Handhelds](#-other-consoles--handhelds) (1) · [3D](https://tiggerelpro.github.io/Repairs/3d/#retro-handheld)
-- <img src="./assets/icons/smartphone.svg" width="18" align="absmiddle" alt="Smartphones" /> [Smartphones](#-smartphones) (6) · [3D](https://tiggerelpro.github.io/Repairs/3d/#smartphone)
-- <img src="./assets/icons/pc.svg" width="18" align="absmiddle" alt="PC & Hardware" /> [PC & Hardware](#-pc--hardware) (5) · [3D](https://tiggerelpro.github.io/Repairs/3d/#pc)
-- <img src="./assets/icons/electronics.svg" width="18" align="absmiddle" alt="Wearables & Other Electronics" /> [Wearables & Other Electronics](#-wearables--other-electronics) (5) · [3D](https://tiggerelpro.github.io/Repairs/3d/#electronics)
+- <img src="./assets/icons/ds-fat.svg" width="18" align="absmiddle" alt="Nintendo DS (Original / FAT)" /> [Nintendo DS (Original / FAT)](#-nintendo-ds-original--fat) (9)
+- <img src="./assets/icons/ds-lite.svg" width="18" align="absmiddle" alt="Nintendo DS Lite" /> [Nintendo DS Lite](#-nintendo-ds-lite) (8)
+- <img src="./assets/icons/dsi.svg" width="18" align="absmiddle" alt="Nintendo DSi" /> [Nintendo DSi](#-nintendo-dsi) (6)
+- <img src="./assets/icons/dsi-xl.svg" width="18" align="absmiddle" alt="Nintendo DSi XL" /> [Nintendo DSi XL](#-nintendo-dsi-xl) (4)
+- <img src="./assets/icons/2ds.svg" width="18" align="absmiddle" alt="Nintendo 2DS" /> [Nintendo 2DS](#-nintendo-2ds) (9)
+- <img src="./assets/icons/switch.svg" width="18" align="absmiddle" alt="Nintendo Switch / Lite / 2" /> [Nintendo Switch / Lite / 2](#-nintendo-switch--lite--2) (3)
+- <img src="./assets/icons/controller.svg" width="18" align="absmiddle" alt="Controllers & Console Parts" /> [Controllers & Console Parts](#-controllers--console-parts) (4)
+- <img src="./assets/icons/retro-handheld.svg" width="18" align="absmiddle" alt="Other Consoles & Handhelds" /> [Other Consoles & Handhelds](#-other-consoles--handhelds) (1)
+- <img src="./assets/icons/smartphone.svg" width="18" align="absmiddle" alt="Smartphones" /> [Smartphones](#-smartphones) (6)
+- <img src="./assets/icons/pc.svg" width="18" align="absmiddle" alt="PC & Hardware" /> [PC & Hardware](#-pc--hardware) (5)
+- <img src="./assets/icons/electronics.svg" width="18" align="absmiddle" alt="Wearables & Other Electronics" /> [Wearables & Other Electronics](#-wearables--other-electronics) (5)
 
 ## <img src="./assets/icons/ds-fat.svg" width="28" align="absmiddle" alt="Nintendo DS (Original / FAT)" /> Nintendo DS (Original / FAT)
 
