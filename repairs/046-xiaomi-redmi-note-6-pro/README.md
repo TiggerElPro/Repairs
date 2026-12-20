@@ -3,7 +3,7 @@
 **Category:** Smartphones | **Status:** Sold | **Sale Date:** 2024-09-29 | **Price:** 55 €
 
 ## Problem
-<!-- Write the initial issue or symptoms here -->
+Faulty earpiece. Battery drainage.
 
 ## Repair Explanation
 <!-- Write the diagnosis, repair steps, and replaced parts here -->
