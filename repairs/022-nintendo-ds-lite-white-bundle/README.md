@@ -1,4 +1,6 @@
-# Repair #022 - Nintendo DS Lite White Bundle
+# <img src="../../assets/icons/ds-lite.svg" width="28" align="absmiddle" alt="Nintendo DS Lite" /> Repair #022 - Nintendo DS Lite White Bundle
+
+**Category:** Nintendo DS Lite | **Status:** Sold | **Sale Date:** 2021-09-27 | **Price:** 35 €
 
 ## Problem
 <!-- Write the initial issue or symptoms here -->
@@ -7,6 +9,8 @@
 <!-- Write the diagnosis, repair steps, and replaced parts here -->
 
 ## Photos
-![Photo 1](./photos/photo-1.jpg)
-![Photo 2](./photos/photo-2.jpg)
-![Photo 3](./photos/photo-3.jpg)
+<p>
+  <a href="./photos/photo-1.jpg"><img src="./photos/photo-1.jpg" width="240" alt="Photo 1" /></a>
+  <a href="./photos/photo-2.jpg"><img src="./photos/photo-2.jpg" width="240" alt="Photo 2" /></a>
+  <a href="./photos/photo-3.jpg"><img src="./photos/photo-3.jpg" width="240" alt="Photo 3" /></a>
+</p>

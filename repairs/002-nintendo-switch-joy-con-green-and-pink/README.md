@@ -1,4 +1,6 @@
-# Repair #002 - Nintendo Switch Joy-Con Green and Pink
+# <img src="../../assets/icons/controller.svg" width="28" align="absmiddle" alt="Controllers & Console Parts" /> Repair #002 - Nintendo Switch Joy-Con Green and Pink
+
+**Category:** Controllers & Console Parts | **Status:** Active
 
 ## Problem
 <!-- Write the initial issue or symptoms here -->
@@ -7,7 +9,9 @@
 <!-- Write the diagnosis, repair steps, and replaced parts here -->
 
 ## Photos
-![Photo 1](./photos/photo-1.jpg)
-![Photo 2](./photos/photo-2.jpg)
-![Photo 3](./photos/photo-3.jpg)
-![Photo 4](./photos/photo-4.jpg)
+<p>
+  <a href="./photos/photo-1.jpg"><img src="./photos/photo-1.jpg" width="240" alt="Photo 1" /></a>
+  <a href="./photos/photo-2.jpg"><img src="./photos/photo-2.jpg" width="240" alt="Photo 2" /></a>
+  <a href="./photos/photo-3.jpg"><img src="./photos/photo-3.jpg" width="240" alt="Photo 3" /></a>
+  <a href="./photos/photo-4.jpg"><img src="./photos/photo-4.jpg" width="240" alt="Photo 4" /></a>
+</p>
